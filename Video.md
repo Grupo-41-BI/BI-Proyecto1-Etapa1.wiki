@@ -1,1 +1,1 @@
-Welcome to the BI-Proyecto1-Etapa1 wiki!
+El video se encuentra dentro de los archivos del repositorio como `PresentacionP1E1.mp4`
